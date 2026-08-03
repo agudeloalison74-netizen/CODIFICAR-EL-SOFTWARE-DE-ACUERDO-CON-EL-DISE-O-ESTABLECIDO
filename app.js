@@ -1,6 +1,8 @@
 import express from "express";
+import { configDotenv } from "dotenv";
+configDotenv();
 const app = express();
-const port = 3000;
+const port = process.env.PUERTO || 3000;
 
 app.get("/", (req, res) => {
     res.send("Aprendiz ficha 3407182");
